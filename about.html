@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>About Us | Shree Krushn Restaurant</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f8f8f8;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap: wrap;
+padding:15px 40px;
+background:black;
+position:sticky;
+top:0;
+z-index:1000;
+}
+.logo{
+display:flex;
+align-items:center;
+gap:12px;
+font-size:22px;
+font-weight:bold;
+color:orange;
+}
+.logo img{
+width:55px;
+height:55px;
+border-radius:50%;
+object-fit:cover;
+animation:rotateLogo 8s linear infinite;
+}
+@keyframes rotateLogo{
+from{transform:rotate(0deg);}
+to{transform:rotate(360deg);}
+}
+.nav-links{
+display:flex;
+gap:10px;
+flex-wrap:wrap;
+justify-content: center;
+}
+.nav-links a{
+background:linear-gradient(to right,#f4b400,#ffcc00);
+padding:10px 18px;
+color:white;
+text-decoration:none;
+border-radius:25px;
+font-weight:bold;
+opacity:0;
+transform:translateY(-40px);
+animation:dropDown 0.6s forwards;
+}
+.nav-links a:nth-child(1){animation-delay:.2s;}
+.nav-links a:nth-child(2){animation-delay:.4s;}
+.nav-links a:nth-child(3){animation-delay:.6s;}
+.nav-links a:nth-child(4){animation-delay:.8s;}
+.nav-links a:nth-child(5){animation-delay:1s;}
+.nav-links a:nth-child(6){animation-delay:1.2s;}
+@keyframes dropDown{
+from{
+opacity:0;
+transform:translateY(-40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+.nav-links a:hover{
+background:orange;
+transform:scale(1.05);
+}
+
+.hero{
+height:70vh;
+background:url("weg.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+position:relative;
+}
+
+.hero::before{
+content:"";
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.6);
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+color:white;
+}
+
+.hero-content h1{
+font-size:55px;
+animation:slideText 6s infinite;
+}
+
+@keyframes slideText{
+
+0%{
+opacity:0;
+transform:translateX(-250px);
+}
+
+50%{
+opacity:1;
+transform:translateX(0);
+}
+
+100%{
+opacity:0;
+transform:translateX(250px);
+}
+
+}
+
+.hero-content p{
+font-size:20px;
+margin-top:15px;
+}
+
+.about-heading{
+text-align:center;
+font-size:45px;
+font-weight:bold;
+margin:70px 0 40px;
+background:linear-gradient(90deg,#ff9800,#ff5722,#ff9800);
+background-size:200%;
+background-clip: text;
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+animation:shine 4s linear infinite;
+}
+
+@keyframes shine{
+
+0%{
+background-position:0%;
+}
+
+100%{
+background-position:200%;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="navbar">
+
+<div class="logo">
+
+<img src="logo.jpeg">
+
+Shree Krushn Restaurant 🍴
+
+</div>
+
+<div class="nav-links">
+
+<a href="index.html">Home</a>
+
+<a href="about.html">About</a>
+
+<a href="menu.html">Menu</a>
+
+<a href="contact.html">Contact</a>
+
+<a href="order.html">Online Order</a>
+
+<a href="table.html">Table Booking</a>
+
+</div>
+
+</div>
+
+<div class="hero">
+
+<div class="hero-content">
+
+<h1>About Our Restaurant</h1>
+
+<p>
+Serving Happiness Through Delicious Food
+</p>
+
+</div>
+
+</div>
+
+<h2 class="about-heading">
+✨ Discover Our Story ✨
+</h2>
+
+<!-- ABOUT SECTION -->
+
+<section class="about-section">
+
+<div class="restaurant-card">
+
+<i class="fa-solid fa-utensils"></i>
+
+<h2>Shree Krushn Restaurant</h2>
+
+<p>
+Delicious Food • Quality Service • Happy Customers
+</p>
+
+</div>
+
+<div class="about-text">
+
+<h2>Welcome To Shree Krushn Restaurant 🍴</h2>
+
+<p>
+Shree Krushn Restaurant is a place where delicious food meets excellent service. We are dedicated to serving fresh, hygienic and high-quality meals that satisfy every customer.
+</p>
+
+<p>
+From authentic South Indian dishes to mouth-watering Pav Bhaji, our menu is prepared with carefully selected ingredients and traditional recipes.
+</p>
+
+<p>
+Our goal is not only to serve food but also to create memorable dining experiences for families, friends and food lovers.
+</p>
+
+</div>
+
+</section>
+
+<style>
+
+.about-section{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:50px;
+padding:80px 30px;
+flex-wrap:wrap;
+}
+
+.restaurant-card{
+background:linear-gradient(135deg,#111,#222);
+color:white;
+padding:60px 40px;
+border-radius:30px;
+text-align:center;
+max-width:450px;
+box-shadow:0 15px 40px rgba(0,0,0,.3);
+border:3px solid orange;
+transition:.5s;
+}
+
+.restaurant-card:hover{
+transform:translateY(-10px);
+}
+
+.restaurant-card i{
+font-size:70px;
+color:#ffb300;
+margin-bottom:20px;
+}
+
+.restaurant-card h2{
+font-size:34px;
+margin-bottom:15px;
+}
+
+.restaurant-card p{
+font-size:18px;
+line-height:1.8;
+color:#ddd;
+}
+
+.about-text{
+max-width:600px;
+background:white;
+padding:35px;
+border-radius:25px;
+box-shadow:0 10px 25px rgba(0,0,0,.12);
+}
+
+.about-text h2{
+font-size:38px;
+color:#ff9800;
+margin-bottom:20px;
+}
+
+.about-text p{
+font-size:18px;
+line-height:1.9;
+color:#444;
+margin-bottom:15px;
+}
+
+</style>
+
+<!-- MISSION & VISION -->
+
+<h2 class="about-heading">
+🎯 Mission & Vision
+</h2>
+
+<div class="mv-section">
+
+<div class="mv-card">
+
+<i class="fa-solid fa-bullseye"></i>
+
+<h3>Our Mission</h3>
+
+<p>
+To provide delicious, hygienic and affordable food while maintaining the highest standards of quality, taste and customer satisfaction.
+</p>
+
+</div>
+
+<div class="mv-card">
+
+<i class="fa-solid fa-eye"></i>
+
+<h3>Our Vision</h3>
+
+<p>
+To become the most trusted and loved restaurant by delivering exceptional taste, quality service and unforgettable dining experiences.
+</p>
+
+</div>
+
+</div>
+
+<style>
+
+.mv-section{
+display:flex;
+justify-content:center;
+gap:30px;
+padding:50px 20px;
+flex-wrap:wrap;
+}
+
+.mv-card{
+width:350px;
+background:white;
+padding:35px;
+border-radius:25px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,.15);
+border-top:5px solid orange;
+transition:.5s;
+}
+
+.mv-card:hover{
+transform:translateY(-10px);
+box-shadow:0 15px 35px rgba(0,0,0,.2);
+}
+
+.mv-card i{
+font-size:55px;
+color:orange;
+margin-bottom:20px;
+}
+
+.mv-card h3{
+font-size:28px;
+margin-bottom:15px;
+color:#222;
+}
+
+.mv-card p{
+font-size:17px;
+line-height:1.8;
+color:#555;
+}
+
+</style>
+
+
+<!-- WHY CHOOSE US -->
+
+<h2 class="about-heading">
+⭐ Why Choose Us
+</h2>
+
+<div class="why-us">
+
+<div class="why-card">
+
+<i class="fa-solid fa-headset"></i>
+
+<h3>Master Chefs</h3>
+
+<p>
+Our experienced chefs prepare every dish with passion, perfection and authentic taste.
+</p>
+
+</div>
+
+<div class="why-card">
+
+<i class="fa-solid fa-utensils"></i>
+
+<h3>Quality Food</h3>
+
+<p>
+Fresh ingredients, hygienic cooking and premium quality food for every customer.
+</p>
+
+</div>
+
+<div class="why-card">
+
+<i class="fa-solid fa-headset"></i>
+
+<h3>Best Service</h3>
+
+<p>
+Friendly staff and quick service to make your dining experience memorable.
+</p>
+
+</div>
+
+<div class="why-card">
+
+<i class="fa-solid fa-motorcycle"></i>
+
+<h3>Fast Delivery</h3>
+
+<p>
+Quick and reliable food delivery with freshness guaranteed.
+</p>
+
+</div>
+
+</div>
+
+<style>
+
+.why-us{
+display:flex;
+justify-content:center;
+gap:25px;
+padding:50px 20px;
+flex-wrap:wrap;
+}
+
+.why-card{
+width:280px;
+background:white;
+padding:30px;
+border-radius:25px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,.15);
+transition:.5s;
+border-top:5px solid orange;
+}
+
+.why-card:hover{
+transform:translateY(-10px) scale(1.03);
+}
+
+.why-card i{
+font-size:55px;
+color:orange;
+margin-bottom:20px;
+}
+
+.why-card h3{
+font-size:25px;
+margin-bottom:15px;
+}
+
+.why-card p{
+font-size:16px;
+line-height:1.8;
+color:#555;
+}
+
+</style>
+
+
+</div>
+
+<!-- OWNER MESSAGE -->
+
+<div class="owner-message">
+
+<h2> Owner's Message</h2>
+
+<p>
+Thank you for choosing Shree Krushn Restaurant. We are committed to serving delicious food, maintaining quality, and creating memorable dining experiences for every guest.
+</p>
+
+</div>
+</br>
+</br>
+</br>
+</br>
+</br>
+
+
+<!-- THANK YOU SECTION -->
+
+<div class="thank-you">
+
+<h2></h2>
+
+<p>
+
+</p>
+
+</div>
+
+<style>
+
+
+/* OWNER MESSAGE */
+
+.owner-message{
+max-width:1000px;
+margin:50px auto;
+background:white;
+padding:40px;
+border-radius:25px;
+box-shadow:0 10px 25px rgba(0,0,0,.12);
+text-align:center;
+}
+
+.owner-message h2{
+color:orange;
+margin-bottom:20px;
+font-size:35px;
+}
+
+.owner-message p{
+font-size:18px;
+line-height:1.9;
+color:#555;
+}
+
+
+/* FOOTER */
+
+.footer1{
+background:#0f172b;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.footer2{
+background:#0f172b;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+font-size:35px;
+}
+
+.about-heading{
+font-size:30px;
+}
+
+.gallery-box,
+.mv-card,
+.why-card{
+width:100%;
+max-width:330px;
+}
+
+.owner-message{
+margin:20px;
+padding:25px;
+}
+
+}
+
+</style>
+
+<footer class="footer1">
+🍽️ Shree Krushn Restaurant - Taste That Brings Happiness 🍽️
+</footer>
+
+<footer class="footer2">
+Copyright © 2026 Shree Krushn Restaurant.
+All Rights Reserved.
+</footer>
+
+</body>
+</html>

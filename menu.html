@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu | Shree Krushn Restaurant</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f5f5f5;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap: wrap;
+padding:15px 40px;
+background:black;
+position:sticky;
+top:0;
+z-index:1000;
+}
+.logo{
+display:flex;
+align-items:center;
+gap:12px;
+font-size:22px;
+font-weight:bold;
+color:orange;
+}
+.logo img{
+width:55px;
+height:55px;
+border-radius:50%;
+object-fit:cover;
+animation:rotateLogo 8s linear infinite;
+}
+@keyframes rotateLogo{
+from{transform:rotate(0deg);}
+to{transform:rotate(360deg);}
+}
+.nav-links{
+display:flex;
+gap:10px;
+flex-wrap:wrap;
+justify-content: center;
+}
+.nav-links a{
+background:linear-gradient(to right,#f4b400,#ffcc00);
+padding:10px 18px;
+color:white;
+text-decoration:none;
+border-radius:25px;
+font-weight:bold;
+opacity:0;
+transform:translateY(-40px);
+animation:dropDown 0.6s forwards;
+}
+.nav-links a:nth-child(1){animation-delay:.2s;}
+.nav-links a:nth-child(2){animation-delay:.4s;}
+.nav-links a:nth-child(3){animation-delay:.6s;}
+.nav-links a:nth-child(4){animation-delay:.8s;}
+.nav-links a:nth-child(5){animation-delay:1s;}
+.nav-links a:nth-child(6){animation-delay:1.2s;}
+@keyframes dropDown{
+from{
+opacity:0;
+transform:translateY(-40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+.nav-links a:hover{
+background:orange;
+transform:scale(1.05);
+}
+/* HEADER */
+
+.header{
+background:url("weg.jpg");
+background-size:cover;
+background-position:center;
+height:45vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+position:relative;
+}
+
+.header::before{
+content:"";
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.5);
+}
+
+.header-content{
+position:relative;
+z-index:1;
+color:white;
+}
+
+.header-content h1{
+font-size:50px;
+white-space:nowrap;
+animation:menuMove 6s infinite;
+}
+
+@keyframes menuMove{
+
+0%{
+opacity:0;
+transform:translateX(-300px);
+}
+
+25%{
+opacity:1;
+transform:translateX(0);
+}
+
+75%{
+opacity:1;
+transform:translateX(0);
+}
+
+100%{
+opacity:0;
+transform:translateX(300px);
+}
+
+}
+
+.header-content p{
+font-size:20px;
+margin-top:10px;
+}
+
+.menu-title{
+text-align:center;
+font-size:40px;
+color:orange;
+margin:40px 0;
+}
+
+/* CATEGORY BUTTONS */
+
+.category{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+margin-bottom:40px;
+}
+
+.category button{
+padding:14px 28px;
+border:none;
+border-radius:40px;
+font-size:15px;
+font-weight:bold;
+cursor:pointer;
+color:white;
+transition:.4s;
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+background:linear-gradient(135deg,#2c2c2c,#4d4d4d);
+}
+
+.category button:hover{
+transform:translateY(-5px);
+box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+
+/* MENU */
+
+.menu{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+padding:20px;
+}
+
+.hidden{
+display:none;
+}
+
+/* PREMIUM CARD */
+
+.card{
+width:300px;
+background:#fff;
+border-radius:25px;
+overflow:hidden;
+position:relative;
+border:3px solid #efa906;
+box-shadow:
+0 10px 25px rgba(0,0,0,.15),
+0 0 15px rgba(255,179,0,.3);
+transition:.5s;
+}
+
+.card:hover{
+transform:translateY(-12px) scale(1.03);
+box-shadow:
+0 15px 35px rgba(0,0,0,.25),
+0 0 25px rgba(255,179,0,.6);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+transition:.6s;
+border-bottom:3px solid #ffb300;
+}
+
+.card:hover img{
+transform:scale(1.12);
+}
+
+.card h3{
+text-align:center;
+padding:15px 10px 5px;
+font-size:22px;
+color:#222;
+font-weight:bold;
+}
+
+.card p{
+text-align:center;
+font-size:24px;
+font-weight:bold;
+color:#2E7D32;
+padding:10px 0 20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+
+<div class="logo">
+<img src="logo.jpeg">
+Shree Krushn Restaurant 🍴
+</div>
+
+<div class="nav-links">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="menu.html">Menu</a>
+<a href="contact.html">Contact</a>
+<a href="order.html">Online Order</a>
+<a href="table.html">Table Booking</a>
+</div>
+
+</div>
+
+<div class="header">
+<div class="header-content">
+<h1>🍴 Our Special Menu 🍴</h1>
+<p>Fresh • Delicious • Hygienic</p>
+</div>
+</div>
+
+<h2 class="menu-title">Today's Special Dishes</h2>
+
+<div class="category">
+
+<button onclick="showMenu('dosa')">🍽 Mysore Food</button>
+
+<button onclick="showMenu('paper')">🍽 Paper Dosa</button>
+
+<button onclick="showMenu('masala')">🍽 Masala Special</button>
+
+<button onclick="showMenu('pav')">🍽 Pav Bhaji</button>
+
+</div>
+
+<!-- MYSORE FOOD START -->
+
+<div id="dosa" class="menu">
+
+    <div class="card">
+<img src="21.jpeg">
+<h3>Mysore Dosa</h3>
+<p>₹100</p>
+</div>
+
+<div class="card">
+<img src="p.jpeg">
+<h3>Butter Mysore Dosa</h3>
+<p>₹110</p>
+</div>
+
+<div class="card">
+<img src="26.jpeg">
+<h3>Cheese Mysore Dosa</h3>
+<p>₹130</p>
+</div>
+
+<div class="card">
+<img src="27.jpeg">
+<h3>Paneer Mysore Dosa</h3>
+<p>₹120</p>
+</div>
+
+<div class="card">
+<img src="28.jpeg">
+<h3>Ghotala Dosa</h3>
+<p>₹200</p>
+</div>
+
+<div class="card">
+<img src="c.jpeg">
+<h3>Red Ghotala Dosa</h3>
+<p>₹210</p>
+</div>
+
+<div class="card">
+<img src="30.jpeg">
+<h3>Matka Mysore Dosa</h3>
+<p>₹250</p>
+</div>
+
+</div>
+
+<!-- MASALA FOOD -->
+
+<div id="masala" class="menu hidden">
+
+<div class="card">
+<img src="41.jpeg">
+<h3>Masala Dosa</h3>
+<p>₹100</p>
+</div>
+
+<div class="card">
+<img src="42.jpeg">
+<h3>Butter Masala Dosa</h3>
+<p>₹110</p>
+</div>
+
+<div class="card">
+<img src="43.jpeg">
+<h3>Paneer Masala Dosa</h3>
+<p>₹120</p>
+</div>
+
+<div class="card">
+<img src="44.jpeg">
+<h3>Cheese Masala Dosa</h3>
+<p>₹130</p>
+</div>
+
+<div class="card">
+<img src="45.jpeg">
+<h3>Paneer Cheese Masala Dosa</h3>
+<p>₹130</p>
+</div>
+
+<div class="card">
+<img src="46.jpeg">
+<h3>Jini Roll Dosa</h3>
+<p>₹150</p>
+</div>
+
+<div class="card">
+<img src="47.jpeg">
+<h3>Raja Rani</h3>
+<p>₹150</p>
+</div>
+
+<div class="card">
+<img src="48.jpeg">
+<h3>Cheese Tomato Dosa</h3>
+<p>₹150</p>
+</div>
+
+<div class="card">
+<img src="49.jpeg">
+<h3>Palak Paneer Dosa</h3>
+<p>₹150</p>
+</div>
+
+<div class="card">
+<img src="50.jpeg">
+<h3>Cheese Palak Paneer Dosa</h3>
+<p>₹170</p>
+</div>
+
+<div class="card">
+<img src="51.jpeg">
+<h3>American Chopsuey Dosa</h3>
+<p>₹200</p>
+</div>
+
+<div class="card">
+<img src="52.jpeg">
+<h3>Italian Chopsuey Dosa</h3>
+<p>₹200</p>
+</div>
+
+<div class="card">
+<img src="53.jpeg">
+<h3>Special Dosa</h3>
+<p>₹200</p>
+</div>
+
+</div>
+
+<!-- PAPER DOSA START -->
+
+<div id="paper" class="menu hidden">
+
+    <div class="card">
+<img src="25.jpeg">
+<h3>Paper Dosa</h3>
+<p>₹50</p>
+</div>
+
+<div class="card">
+<img src="14.jpeg">
+<h3>Cheese Paper</h3>
+<p>₹80</p>
+</div>
+
+<div class="card">
+<img src="23.jpeg">
+<h3>Baby Paper</h3>
+<p>₹50</p>
+</div>
+
+<div class="card">
+<img src="24.jpeg">
+<h3>Cheese Garlic Paper</h3>
+<p>₹90</p>
+</div>
+
+<div class="card">
+<img src="12.jpeg">
+<h3>Garlic Paper</h3>
+<p>₹60</p>
+</div>
+
+</div>
+
+<!-- PAV BHAJI -->
+
+<div id="pav" class="menu hidden">
+
+<div class="card">
+<img src="13.jpeg">
+<h3>Pav Bhaji</h3>
+<p>₹80</p>
+</div>
+
+<div class="card">
+<img src="15.jpeg">
+<h3>Butter Pav Bhaji</h3>
+<p>₹90</p>
+</div>
+
+<div class="card">
+<img src="16.jpeg">
+<h3>Cheese Pav Bhaji</h3>
+<p>₹100</p>
+</div>
+
+<div class="card">
+<img src="17.jpeg">
+<h3>Special Pav Bhaji</h3>
+<p>₹120</p>
+</div>
+
+<div class="card">
+<img src="18.jpeg">
+<h3>Extra Pav</h3>
+<p>₹05</p>
+</div>
+
+</div>
+
+<footer style="background:#0f172b;color:white;text-align:center;padding:20px;margin-top:30px;">
+🍽️ Thank You For Visiting – Visit Again! 🍽️
+</footer>
+
+<footer style="background:#0f172b;color:white;text-align:center;padding:15px;">
+Copyright © 2026 Shree Krushn Restaurant.
+All Rights Reserved.
+</footer>
+
+<script>
+
+function showMenu(menuId){
+
+document.getElementById("dosa").classList.add("hidden");
+document.getElementById("paper").classList.add("hidden");
+document.getElementById("masala").classList.add("hidden");
+document.getElementById("pav").classList.add("hidden");
+
+document.getElementById(menuId).classList.remove("hidden");
+
+}
+
+</script>
+
+<style>
+
+@media(max-width:768px){
+
+.navbar{
+flex-direction:column;
+text-align:center;
+}
+
+.logo{
+justify-content:center;
+margin-bottom:10px;
+}
+
+.nav-links{
+justify-content:center;
+}
+
+.nav-links a{
+font-size:14px;
+padding:8px 12px;
+}
+
+.header-content h1{
+font-size:32px;
+white-space:normal;
+}
+
+.menu-title{
+font-size:28px;
+}
+
+.category{
+gap:8px;
+}
+
+.category button{
+padding:10px 14px;
+font-size:13px;
+}
+
+.card{
+width:100%;
+max-width:330px;
+}
+
+}
+
+</style>
+
+</body>
+</html>
